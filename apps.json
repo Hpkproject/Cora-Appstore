@@ -6,8 +6,14 @@
       "description": "A beta of the Nintendo Boi app (full offline support).",
       "icon": "./icons/nboi.png",
       "version": "1.0.0",
-      "hpk": "https://huggingface.co/Jayden-Jxo/Cora-App-Repo/resolve/main/apps/nintendoboi/latest.hpk",
-      "updateUrl": "./updates/nboi-beta.json"
+      "hpk": "https://huggingface.co/Jayden-Jxo/Cora-App-Repo/resolve/main/apps/nintendoboi/latest.hpk"
+    },
+    { "id": "ugp",
+      "name": "SuperUser Games",
+      "description": "Over 1000+ free games.",
+      "icon": "https://hpkproject.github.io/Cora-Appstore/icons/ugp.png",
+      "version": "1.0.0",
+      "hpk": "https://huggingface.co/Jayden-Jxo/Cora-App-Repo/resolve/main/apps/ugp/latest.hpk"
     }
   ]
 }
